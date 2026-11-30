@@ -125,7 +125,7 @@ export const LightboxModal = ({ artwork, onClose, lang }) => {
             {/* Footer of modal */}
             <div className="mt-8 pt-4 border-t border-outline-variant/30 dark:border-neutral-800 flex items-center justify-between">
               <span className="font-sans text-[0.625rem] text-tertiary dark:text-neutral-400">
-                © 墨韻 InkVision 作品著作權所有
+                © 初雪 InkVision 作品著作權所有
               </span>
               <button
                 type="button"

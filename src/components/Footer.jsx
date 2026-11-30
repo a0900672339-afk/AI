@@ -13,10 +13,10 @@ export const Footer = ({ lang, onOpenResume }) => {
         {/* Brand & Philosophy in Footer */}
         <div className="flex flex-col items-center md:items-start">
           <span className="font-serif text-lg tracking-wider text-on-surface dark:text-neutral-100 font-medium">
-            墨韻 / InkVision
+            初雪 / InkVision
           </span>
           <p className="font-sans text-xs text-tertiary dark:text-neutral-400 mt-1 text-center md:text-left font-light">
-            © 2025 墨韻 InkVision. All Rights Reserved. 雅致留白・以筆墨與數位勾勒視界.
+            © 2025 初雪 InkVision. All Rights Reserved. 雅致留白・以筆墨與數位勾勒視界.
           </p>
         </div>
 

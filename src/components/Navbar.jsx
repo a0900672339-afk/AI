@@ -38,11 +38,11 @@ export const Navbar = ({ lang, setLang, isDark, setIsDark, activeSection }) => {
         {/* Brand Logo & Seal Stamp */}
         <a href="#" className="flex items-center gap-3.5 group">
           <div className="w-9 h-9 bg-primary text-on-primary flex items-center justify-center rounded seal-stamp transition-transform duration-300 group-hover:scale-95 shadow-sm">
-            <span className="font-serif text-sm font-bold tracking-tighter">墨印</span>
+            <span className="font-serif text-sm font-bold tracking-tighter">初雪</span>
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-lg tracking-wider text-on-surface dark:text-neutral-100 font-medium leading-tight">
-              墨韻 / InkVision
+              初雪 / InkVision
             </span>
             <span className="font-sans text-[0.625rem] tracking-[0.2em] text-tertiary dark:text-neutral-400 uppercase font-semibold">
               2D Visual Concept Art

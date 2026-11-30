@@ -7,7 +7,7 @@ export const ResumeModal = ({ isOpen, onClose, lang }) => {
 
   const handleDownload = () => {
     const resumeText = `========================================================
-墨韻 / InkVision — 2D 數位藝術與概念原畫師 履歷簡介
+初雪 / InkVision — 2D 數位藝術與概念原畫師 履歷簡介
 ========================================================
 
 聯絡信箱: contact@inkvision.art

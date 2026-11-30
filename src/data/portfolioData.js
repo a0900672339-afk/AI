@@ -1,16 +1,16 @@
 export const portfolioData = {
   artist: {
-    name: "墨韻 / InkVision",
-    sealText: "墨印",
+    name: "初雪 / InkVision",
+    sealText: "初雪",
     tagline: "2D Visual Concept Art",
     titleZh: "以筆墨與數位，勾勒 2D 視界",
     titleEn: "Delineating the 2D Horizon with Digital Ink",
-    subheadingZh: "專注於 2D 數位插畫、角色原畫設定與世界觀概念設計。融合東方留白意境與現代數位美術，以精煉線稿與沉穩色調構築詩性世界。",
+    subheadingZh: "長期專注於私人商業接案、服裝設計、平面設計、2D數位插畫、角色創作。",
     subheadingEn: "Specializing in 2D digital illustration, character concept design, and worldbuilding. Merging eastern negative space aesthetics with contemporary digital artistry.",
     verticalPoemZh: "松煙墨韻 ‧ 意境留白",
     verticalPoemEn: "Pine Smoke Ink · Negative Space",
     rubricTagZh: "2D Concept Artist & Illustrator",
-    galleryBadgeZh: "個人數位畫廊 2025",
+    galleryBadgeZh: "個人數位畫廊",
     email: "contact@inkvision.art",
     locationZh: "工作室地點：台北 / 遠距全球協同創作 (Remote Global)",
     locationEn: "Studio: Taipei / Remote Global Collaboration",
@@ -30,7 +30,7 @@ export const portfolioData = {
     titleZh: "《雲境孤客》‧ 世界觀氛圍稿",
     titleEn: "Solitary Wanderer of Cloud Realm",
     series: "Concept Series #01",
-    sealBadge: "墨韻原創",
+    sealBadge: "初雪原創",
     figNumber: "FIG. 2024-C09 // MATTE & CHARACTER",
     note: "100% ORIGINAL DESIGN",
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBwONJFuTvpY7JTzb3vNMNxQqLp6gJEUyHrx8gxpi8QqvXSweM1VKhluzsK9-k8MCu1rLUNLrIN086AJHoMwLDxIGErm0tezcVPOVVq_9Qh8HNfmQR_LYXgj0WN729EPHiyKJUme6ljcxs5vudq5Gx2Bfwt6ZzshBASzoOLaVYfS9ZPaMnpmpdzT52a-lAi9ep9s0fn-kpJoYRGgZEHlaPuCRZBXX-YmInggmzWQw"
@@ -38,8 +38,8 @@ export const portfolioData = {
 
   metrics: [
     { value: "8+", labelZh: "年美術資歷", labelEn: "Years Experience", color: "text-primary" },
-    { value: "50+", labelZh: "商業項目合作", labelEn: "Commercial Projects", color: "text-secondary" },
-    { value: "3", unitZh: "次", unitEn: "", labelZh: "國際插畫入圍", labelEn: "International Awards", color: "text-on-surface" }
+    { value: "100+", labelZh: "私人商業接案", labelEn: "Private Commissions", color: "text-secondary" },
+    { value: "500+", unitZh: "", unitEn: "", labelZh: "服裝設計作品", labelEn: "Fashion Design Works", color: "text-on-surface" }
   ],
 
   categories: [
@@ -52,7 +52,7 @@ export const portfolioData = {
   artworks: [
     {
       id: 0,
-      titleZh: "《鶴歸錄》‧ 劍隱青翎",
+      titleZh: "精緻立繪",
       titleEn: "Return of the Crane: Hidden Feather Blade",
       category: "character",
       categoryNameZh: "角色設計 / Character Design",
